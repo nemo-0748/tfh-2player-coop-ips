@@ -85,8 +85,12 @@ instructions were derived a second time.
 
 ## Self-Testing
 
-All testing and verification were done by me on Azahar, extensively and hands-on, through the latest
-stage:
+All testing and verification were done by me, extensively and hands-on, on Azahar through the latest
+stage. The patch has also been tested on 3DS systems.
+
+**Online play and download play have NOT BEEN TESTED.**
+
+Testing on Azahar covered:
 
 - Byte-for-byte rebuild matches from the specs.
 - Matching installed `code.ips` hash prefixes on both emulators.
@@ -94,14 +98,14 @@ stage:
 - Link switching.
 - Camera and start-placement hooks.
 
-Not tested: the cheats in `cheats.txt`, real 3DS hardware, online play (including Pretendo), and three real players. The chest
-room and level-end fixes were tested with a temporary level shortcut; a full four-stage run on the
-final patch has not been reported.
+Also not tested: the cheats in `cheats.txt` and three real players. The chest room and level-end fixes
+were tested with a temporary level shortcut; a full four-stage run on the final patch has not been
+reported.
 
 ## Acknowledgments & AI Assistance
 
 Claude (an AI model by Anthropic) helped diagnose problems, understand areas of the code, and suggest
-patches. All testing and verification were done by me on Azahar.
+patches. All testing and verification were done by me, on Azahar and on 3DS systems.
 
 ## Bugs and Feedback
 
