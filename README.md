@@ -6,6 +6,13 @@ on the touch screen.
 
 No game code, ROMs, or save data are included. You need your own copy of the game.
 
+## Switching Links
+
+The host taps the **top part** of the right-hand player card on the touch screen to switch between
+Green Link and Red Link, and taps it again to switch back.
+
+<img src="docs/tap_area.png" width="437" alt="Screenshot with the tap area outlined on the top part of the right-hand player card">
+
 ## Target
 
 | | |
@@ -103,6 +110,8 @@ This patch may still have bugs. Please report them by
 version, the level or screen, what each player was doing, and whether you had swapped Links.
 
 ## Disclaimer
+
+The screenshot shows game artwork that belongs to Nintendo.
 
 A fan project, not affiliated with or endorsed by Nintendo. *The Legend of Zelda* is a trademark of
 Nintendo.
