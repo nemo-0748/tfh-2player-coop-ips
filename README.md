@@ -65,6 +65,26 @@ slot unchanged. These cheat codes have **not** been tested in the game.
 The folder uses the base title ID, even with the 2.1.0 update installed. For co-op, install it on both
 systems.
 
+## Install via Universal-Updater
+
+For a 3DS with Luma3DS. Add this store once, then install and update the patch from it.
+
+<img src="unistore/qr-unistore.png" width="240" alt="QR code for the Universal-Updater store">
+
+Store URL, if you cannot scan:
+
+```text
+https://raw.githubusercontent.com/nemo-0748/tfh-2player-coop-ips/main/unistore/tfh-2player-coop-ips.unistore
+```
+
+1. In Universal-Updater, open **Settings**, then **Select UniStore**, then **+**.
+2. Scan the QR code (or enter the URL).
+3. Select **Tri Force Heroes 2-Player Co-op** and run **Install / Update**.
+
+Then turn on **Enable game patching** in Luma3DS settings (hold SELECT while booting). Installing or
+updating replaces `code.ips` and `cheats.txt` in `luma/titles/0004000000176F00/`, so back up your own
+files first. Local play only: please do not try online or download play yet.
+
 ## What the co-op patch changes
 
 - Lobby, triforce pad and level vote work with two players.

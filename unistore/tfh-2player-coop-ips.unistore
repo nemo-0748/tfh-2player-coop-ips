@@ -1,0 +1,47 @@
+{
+  "storeInfo": {
+    "title": "Tri Force Heroes 2-Player Co-op",
+    "author": "nemo-0748",
+    "description": "Unofficial 2-player local co-op patch for Tri Force Heroes (USA, v2.1.0).",
+    "file": "tfh-2player-coop-ips.unistore",
+    "url": "https://raw.githubusercontent.com/nemo-0748/tfh-2player-coop-ips/main/unistore/tfh-2player-coop-ips.unistore",
+    "version": 3,
+    "revision": 1
+  },
+  "storeContent": [
+    {
+      "info": {
+        "title": "Tri Force Heroes 2-Player Co-op",
+        "author": "nemo-0748",
+        "version": "v1.2.0",
+        "console": [
+          "3DS"
+        ],
+        "category": [
+          "mod"
+        ],
+        "last_updated": "2026-12-28 at 18:23 (UTC)",
+        "description": "2-player local co-op for Tri Force Heroes (USA, v2.1.0). Turn on 'Enable game patching' in Luma3DS settings (hold SELECT on boot). Replaces code.ips and cheats.txt for this game: back up yours first. Local play only; do not use online or download play yet."
+      },
+      "Install / Update": [
+        {
+          "type": "downloadRelease",
+          "repo": "nemo-0748/tfh-2player-coop-ips",
+          "file": "tfh-2player-coop-v.*-luma\\.zip",
+          "output": "sdmc:/tfh-2player-coop-luma.zip",
+          "includePrereleases": false
+        },
+        {
+          "type": "extractFile",
+          "file": "sdmc:/tfh-2player-coop-luma.zip",
+          "input": "",
+          "output": "sdmc:/"
+        },
+        {
+          "type": "deleteFile",
+          "file": "sdmc:/tfh-2player-coop-luma.zip"
+        }
+      ]
+    }
+  ]
+}
