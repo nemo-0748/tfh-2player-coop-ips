@@ -25,7 +25,9 @@ No game code, ROMs, or save data are included. You need your own copy of the gam
 ## Install (Azahar)
 
 1. Copy `patches/update_stage17_placement.ips` to
-   `<Azahar user folder>/load/mods/0004000000176F00/exefs/code.ips`.
+   `<Azahar user folder>/load/mods/0004000000176F00/exefs/`.
+   **You must rename the copied file from `update_stage17_placement.ips` to `code.ips`.
+   The emulator will not load it under its original name.**
 2. Restart the game. For co-op, install it for both players.
 
 ## Optional cheats
