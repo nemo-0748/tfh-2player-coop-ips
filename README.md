@@ -48,6 +48,9 @@ Green Link and Red Link, and taps it again to switch back.
    add the entries to it.
 3. Turn on the entries you want in Azahar's cheat window. Both are off by default.
 
+On a 3DS, the release zip already places the file at `luma/titles/0004000000176F00/cheats.txt`. Open
+the Rosalina menu (by default L + Down + SELECT), choose **Cheats**, and turn on the entries you want.
+
 The cheats are separate from the patch and can be used with or without it. "Materials 10" leaves one
 slot unchanged. These cheat codes have **not** been tested in the game.
 
@@ -55,7 +58,8 @@ slot unchanged. These cheat codes have **not** been tested in the game.
 
 1. Download `tfh-2player-coop-v1.2.0-luma.zip` from the release.
 2. Extract it to the root of the SD card. It places the patch at
-   `luma/titles/0004000000176F00/code.ips`, already named correctly.
+   `luma/titles/0004000000176F00/code.ips`, already named correctly, with the optional `cheats.txt`
+   next to it. If you already have a `cheats.txt` there, back it up first so it is not overwritten.
 3. Turn on **Enable game patching** in the Luma3DS configuration menu (hold SELECT while booting).
 
 The folder uses the base title ID, even with the 2.1.0 update installed. For co-op, install it on both
