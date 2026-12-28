@@ -96,6 +96,12 @@ final patch has not been reported.
 Claude (an AI model by Anthropic) helped diagnose problems, understand areas of the code, and suggest
 patches. All testing and verification were done by me on Azahar.
 
+## Bugs and Feedback
+
+This patch may still have bugs. Please report them by
+[opening an issue](https://github.com/nemo-0748/tfh-2player-coop-ips/issues). Include your Azahar
+version, the level or screen, what each player was doing, and whether you had swapped Links.
+
 ## Disclaimer
 
 A fan project, not affiliated with or endorsed by Nintendo. *The Legend of Zelda* is a trademark of
