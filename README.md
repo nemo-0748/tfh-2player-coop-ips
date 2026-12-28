@@ -4,6 +4,8 @@ An unofficial IPS patch for *The Legend of Zelda: Tri Force Heroes* (3DS, USA) t
 play local co-op. The host controls the third Link and swaps to it by tapping the third player card
 on the touch screen.
 
+**Only local play has been tested and is supported at the moment.**
+
 No game code, ROMs, or save data are included. You need your own copy of the game.
 
 ## Switching Links
@@ -88,7 +90,8 @@ instructions were derived a second time.
 All testing and verification were done by me, extensively and hands-on, on Azahar through the latest
 stage. The patch has also been tested on 3DS systems.
 
-**Online play and download play have NOT BEEN TESTED.**
+**Only local play has been tested and is supported at the moment. Online play and download play have
+NOT BEEN TESTED.**
 
 Testing on Azahar covered:
 
