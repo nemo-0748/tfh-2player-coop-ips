@@ -51,6 +51,16 @@ Green Link and Red Link, and taps it again to switch back.
 The cheats are separate from the patch and can be used with or without it. "Materials 10" leaves one
 slot unchanged. These cheat codes have **not** been tested in the game.
 
+## Install (3DS with Luma3DS)
+
+1. Download `tfh-2player-coop-v1.2.0-luma.zip` from the release.
+2. Extract it to the root of the SD card. It places the patch at
+   `luma/titles/0004000000176F00/code.ips`, already named correctly.
+3. Turn on **Enable game patching** in the Luma3DS configuration menu (hold SELECT while booting).
+
+The folder uses the base title ID, even with the 2.1.0 update installed. For co-op, install it on both
+systems.
+
 ## What the co-op patch changes
 
 - Lobby, triforce pad and level vote work with two players.
@@ -77,8 +87,15 @@ matches byte for byte. Check the files with:
 sha256sum --ignore-missing -c CHECKSUMS.sha256
 ```
 
-(`ips-patches.zip` is attached to the release; put it next to `CHECKSUMS.sha256` to check it.) To
-decode the patch:
+(The release zip is listed too; put it next to `CHECKSUMS.sha256` to check it.) To rebuild and verify
+the release zip:
+
+```sh
+mkdir -p dist
+python scripts/package_release.py v1.2.0
+```
+
+To decode the patch:
 
 ```sh
 python scripts/inspect_ips.py patches/update_stage17_placement.ips --spec specs/stage17.json
