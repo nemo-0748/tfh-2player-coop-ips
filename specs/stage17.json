@@ -1,0 +1,214 @@
+{
+ "name": "stage17",
+ "title_id_folder": "0004000000176F00",
+ "game_version": "2.1.0",
+ "code_bin_sha256": "1f8d4b153b19631c65ac813106555013327ce57c60f390ea508ddc63b5cb6bbd",
+ "ips_sha256": "77537aa43c751bd536d259e39e089a2a4f88243b18a629e07fbcdefd8d1ff027",
+ "edits": [
+  {
+   "va": "0x12AC90",
+   "hex": "4ef915ea",
+   "what": "Stage 6: local-Link lookup follows the switch"
+  },
+  {
+   "va": "0x1971F4",
+   "hex": "05",
+   "what": "Stage 7: spectate test rewrite"
+  },
+  {
+   "va": "0x1971FC",
+   "hex": "a713",
+   "what": "Stage 7: spectate test rewrite"
+  },
+  {
+   "va": "0x197200",
+   "hex": "20",
+   "what": "Stage 7: spectate test rewrite"
+  },
+  {
+   "va": "0x197202",
+   "hex": "11e31514d4050210a01301",
+   "what": "Stage 7: spectate test rewrite"
+  },
+  {
+   "va": "0x19720E",
+   "hex": "50e0",
+   "what": "Stage 7: spectate test rewrite"
+  },
+  {
+   "va": "0x19B8CC",
+   "hex": "de3614ea",
+   "what": "Stage 16: end the chest-room fixed camera while on Red"
+  },
+  {
+   "va": "0x19C4E4",
+   "hex": "453314ea",
+   "what": "Stage 7: camera follows the selected Link"
+  },
+  {
+   "va": "0x1E9710",
+   "hex": "65ff12ea",
+   "what": "Stage 17: clear triforce spot list"
+  },
+  {
+   "va": "0x1E9818",
+   "hex": "2aff12ea",
+   "what": "Stage 17: fill the empty triforce spot"
+  },
+  {
+   "va": "0x38D018",
+   "hex": "61700c",
+   "what": "Stage 6: item message, local-Link check"
+  },
+  {
+   "va": "0x38D22C",
+   "hex": "dc6f0c",
+   "what": "Stage 6: item message, local-Link check"
+  },
+  {
+   "va": "0x38D98C",
+   "hex": "046e0c",
+   "what": "Stage 6: item message, local-Link check"
+  },
+  {
+   "va": "0x38DB58",
+   "hex": "916d0c",
+   "what": "Stage 6: item message, local-Link check"
+  },
+  {
+   "va": "0x54F1BC",
+   "hex": "ac6705",
+   "what": "Stage 5: Talon card tap switches Links"
+  },
+  {
+   "va": "0x551644",
+   "hex": "01",
+   "what": "Stage 1: lobby peer count 2 -> 1"
+  },
+  {
+   "va": "0x553F28",
+   "hex": "02",
+   "what": "Stage 1: lobby session count 3 -> 2"
+  },
+  {
+   "va": "0x56CB10",
+   "hex": "00",
+   "what": "Stage 2: all-three-pads test off"
+  },
+  {
+   "va": "0x56CB12",
+   "hex": "50",
+   "what": "Stage 2: all-three-pads test off"
+  },
+  {
+   "va": "0x56CB60",
+   "hex": "02",
+   "what": "Stage 2: triforce needs 2 instead of 3"
+  },
+  {
+   "va": "0x56CC8C",
+   "hex": "c3f104ea",
+   "what": "Stage 14: switch off at triforce launch"
+  },
+  {
+   "va": "0x56E9E8",
+   "hex": "8bea04ea",
+   "what": "Stage 15: related end-of-level wait ignores Red"
+  },
+  {
+   "va": "0x5AF01C",
+   "hex": "72e803ea",
+   "what": "Stage 6: pad-group lookup follows the switch"
+  },
+  {
+   "va": "0x5BBBE0",
+   "hex": "9fb503ea",
+   "what": "Stage 10: Red Link wears the Hero's Tunic"
+  },
+  {
+   "va": "0x5F81E0",
+   "hex": "36c402ea",
+   "what": "Stages 2, 9, 12: third Link slot active (needs 2+ players, not Coliseum)"
+  },
+  {
+   "va": "0x5FA590",
+   "hex": "95bb02ea",
+   "what": "Stage 15: level-end confirm ignores Red"
+  },
+  {
+   "va": "0x5FA978",
+   "hex": "b3b902ea",
+   "what": "Stage 4: level vote ignores Red"
+  },
+  {
+   "va": "0x6A904C",
+   "hex": "4e46fd0a18009fe5000090e5000050e34746fd0a1904d0e5170410e04746fd0a4346fdea540573",
+   "what": "cave: Stage 4 vote"
+  },
+  {
+   "va": "0x6A9074",
+   "hex": "70402de90040a0e1c39bfaeb0050a0e1a20000ea000050e32800001a0400a0e1ad3cfdeb000050e32400000ad0009fe5000090e5000050e31e00000a0210a0e3c22afdeb000050e31a00000a156c80e23411d6e5020011e31600000ad810d6e5010051e31300001ab41dd6e1dc1041e25c0051e30f00002ab61dd6e1061041e2260051e30b00002aaf13d4e5800051e30a00000a011081e2010051e30300003aa703d4e5200020e2a703c4e58010a0e3af13c4e5010000ea0010a0e3af13c4e5b703d4e53b1e84e20020a0e3200010e30700000a002091e5b430d1e1202081e5b432c1e10020a0e3002081e5b420c1e1010000ea202081e5b422c1e1010000ea7080bde8c8c873",
+   "what": "cave: Stage 5 swap (and Coliseum hook inside)"
+  },
+  {
+   "va": "0x6A917C",
+   "hex": "b723d4e5200012e30400000a1f2002e2d733d4e51f30c3e3023083e1d733c4e50500a0e1f3ffffea20109fe5001091e5a713d1e5200011e36f26fc0ab812d0e5020051e36c26fc1a0100a0e31eff2fe15405730004002de9a723d0e5200012e31504d0e50200a0130400bde8a906eaeaa733d2e5200013e31524d2e50220a0138717fcea",
+   "what": "cave: Stage 6 routines"
+  },
+  {
+   "va": "0x6A9200",
+   "hex": "a713d0e51504d0e5000050e3b5cceb1a200011e30200a013021060e201005ce100c0a0018403c405aeccebea",
+   "what": "cave: Stage 7 camera"
+  },
+  {
+   "va": "0x6A922E",
+   "hex": "51e30100a0031eff2f011924d0e51b34d0e5032082e1013042e2030012e10100a0131eff2f11a723d0e52020c2e3a723c0e5e13bfdea",
+   "what": "cave: Stage 9 slot check (2+ players)"
+  },
+  {
+   "va": "0x6A9264",
+   "hex": "06002de948109fe5001091e5000051e30c00000a281091e5010050e10900001a30109fe5001091e5000051e30500000a1924d1e5070052e30200000a0600bde81800a0e31eff2fe10600bde8080090e54a4afcea681a7300540573",
+   "what": "cave: Stage 10 tunic"
+  },
+  {
+   "va": "0x6A92C2",
+   "hex": "51e30100a0031eff2f013c209fe5002092e5000052e30b00000a1c3092e5040053e30400000a010053e30600001ab032d2e1060053e30300001aa723d0e52020c2e3a723c0e5b73bfdeac9ffffea98f372",
+   "what": "cave: Stage 12 Coliseum, slot"
+  },
+  {
+   "va": "0x6A9314",
+   "hex": "40009fe5000090e5000050e30b00000a1c1090e5040051e30400000a010051e30600001ab012d0e1060051e30300001aa703d4e52000c0e3a703c4e591ffffea1504d4e54affffea98f372",
+   "what": "cave: Stage 12 Coliseum, gather"
+  },
+  {
+   "va": "0x6A93A0",
+   "hex": "18109fe5001091e5000051e3a703d1152000c013a703c1150100a0e3330efbea540573",
+   "what": "cave: Stage 14 switch off"
+  },
+  {
+   "va": "0x6A93EC",
+   "hex": "6c44fd0a20009fe5000090e5000050e36544fd0a1904d0e5000050e36244fd0a170410e06344fd0a5f44fdea540573",
+   "what": "cave: Stage 15 level end"
+  },
+  {
+   "va": "0x6A941C",
+   "hex": "7615fb0a20009fe5000090e5000050e36f15fb0a1904d0e5000050e36c15fb0a180510e06d15fb0a6915fbea540573",
+   "what": "cave: Stage 15 related wait"
+  },
+  {
+   "va": "0x6A944E",
+   "hex": "d2e5020050e31100001a44c09fe500c09ce500005ce30d00000aa7c3dce520001ce30a00000a2cc09fe500c09ce500005ce30600000ab0c2dce105005ce30300001a0000a0e30000c2e52003c4e57c0384e50ac9ebea5405730098f372",
+   "what": "cave: Stage 16 camera"
+  },
+  {
+   "va": "0x6A94AC",
+   "hex": "f00086e5001097e50320a0e3702081e5742081e5782081e59200edea",
+   "what": "cave: Stage 17 clear spots"
+  },
+  {
+   "va": "0x6A94C9",
+   "hex": "1097e50020a0e30130a0e3700091e5030050e313208231740091e5030050e313208231780091e5030050e313208231700091e5030050e30600001a0200a0e3020012e30100a003010012e30000a003700081e5132082e1740091e5030050e30600001a0200a0e3020012e30100a003010012e30000a003740081e5132082e1780091e5030050e30600001a0200a0e3020012e30100a003010012e30000a003780081e5132082e1000097e5a800edea",
+   "what": "cave: Stage 17 fill spot"
+  }
+ ]
+}

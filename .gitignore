@@ -1,0 +1,39 @@
+# build outputs
+/dist/
+/out/
+*_records.txt
+*.zip
+
+# game binaries, dumps, ROMs
+*.bin
+*.3ds
+*.cia
+*.3dsx
+*.cxi
+*.cci
+*.app
+*.szs
+exefs/
+romfs/
+dumps/
+
+# saves and emulator state
+*.sav
+*.dat
+*.cst
+*.bak
+sdmc/
+states/
+load/
+
+# local artifacts
+code.ips
+__pycache__/
+*.pyc
+*.log
+*.gdb
+.claude/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
