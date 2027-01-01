@@ -7,7 +7,7 @@ Run from the repository root. Exits with an error if any check fails.
 import hashlib, re, sys, zipfile
 
 TITLE_ID = "0004000000176F00"
-PATCH = "patches/update_stage17_placement.ips"
+PATCH = "patches/update_stage20_red_card.ips"
 ENTRY = f"luma/titles/{TITLE_ID}/code.ips"
 CHEATS = f"luma/titles/{TITLE_ID}/cheats.txt"
 

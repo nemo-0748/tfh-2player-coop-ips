@@ -30,14 +30,14 @@ Green Link and Red Link, and taps it again to switch back.
 
 | File | What it does |
 |---|---|
-| `patches/update_stage17_placement.ips` | The 2-player co-op patch (latest, Stage 17) |
+| `patches/update_stage20_red_card.ips` | The 2-player co-op patch (latest, Stage 20) |
 | `cheats.txt` | Optional emulator cheats: 99999 rupees, 10 of each material |
 
 ## Install (Azahar)
 
-1. Copy `patches/update_stage17_placement.ips` to
+1. Copy `patches/update_stage20_red_card.ips` to
    `<Azahar user folder>/load/mods/0004000000176F00/exefs/`.
-   **You must rename the copied file from `update_stage17_placement.ips` to `code.ips`.
+   **You must rename the copied file from `update_stage20_red_card.ips` to `code.ips`.
    The emulator will not load it under its original name.**
 2. Restart the game. For co-op, install it for both players.
 
@@ -56,7 +56,7 @@ slot unchanged. These cheat codes have **not** been tested in the game.
 
 ## Install (3DS with Luma3DS)
 
-1. Download `tfh-2player-coop-v1.2.0-luma.zip` from the release.
+1. Download `tfh-2player-coop-v1.3.0-luma.zip` from the release.
 2. Extract it to the root of the SD card. It places the patch at
    `luma/titles/0004000000176F00/code.ips`, already named correctly, with the optional `cheats.txt`
    next to it. If you already have a `cheats.txt` there, back it up first so it is not overwritten.
@@ -94,14 +94,17 @@ files first. Local play only: please do not try online or download play yet.
 - Disconnecting returns you to a usable lobby.
 - The triforce turns the swap off, and the third start spot gets the Link that is not on a pad.
 - Level endings no longer wait on the third Link; the chest room camera follows it.
+- In Roulette Time on the stage screen, Red copies Green's or Blue's pick (chosen at random) instead
+  of counting as the first stage.
+- On the roulette cards, the third player is named "Link" and shows the stage it copied.
 
 ## Reproducibility & Verification
 
-`specs/stage17.json` holds the bytes the patch changes. `scripts/build_ips.py` applies it to your own
+`specs/stage20.json` holds the bytes the patch changes. `scripts/build_ips.py` applies it to your own
 clean `code.bin` and packs the IPS. It needs Python 3 only. Create the `out` folder first.
 
 ```sh
-python scripts/build_ips.py path/to/code.bin specs/stage17.json out/stage17.ips --compare patches/update_stage17_placement.ips
+python scripts/build_ips.py path/to/code.bin specs/stage20.json out/stage20.ips --compare patches/update_stage20_red_card.ips
 ```
 
 The script refuses a `code.bin` with a different SHA-256, and exits with an error unless the result
@@ -116,13 +119,13 @@ the release zip:
 
 ```sh
 mkdir -p dist
-python scripts/package_release.py v1.2.0
+python scripts/package_release.py v1.3.0
 ```
 
 To decode the patch:
 
 ```sh
-python scripts/inspect_ips.py patches/update_stage17_placement.ips --spec specs/stage17.json
+python scripts/inspect_ips.py patches/update_stage20_red_card.ips --spec specs/stage20.json
 ```
 
 The spec was extracted from the finished patch, so a match shows the file can be rebuilt, not that the
@@ -130,8 +133,9 @@ instructions were derived a second time.
 
 ## Self-Testing
 
-All testing and verification were done by me, extensively and hands-on, on Azahar through the latest
-stage. The patch has also been tested on 3DS systems.
+All testing and verification were done by me, extensively and hands-on, on Azahar. Versions up to
+v1.2.0 have also been tested on 3DS systems. The Roulette Time changes in v1.3.0 have been checked on
+Azahar only: the third card shows "Link" and the copied stage.
 
 **Only local play has been tested and is supported at the moment. Online play and download play have
 not been tested.**
@@ -146,7 +150,8 @@ Testing on Azahar covered:
 - Link switching.
 - Camera and start-placement hooks.
 
-Also not tested: the cheats in `cheats.txt` and three real players. The chest room and level-end fixes
+Also not tested: the cheats in `cheats.txt`, three real players, and the roulette cards on screens
+other than the campaign stage screen. The chest room and level-end fixes
 were tested with a temporary level shortcut; a full four-stage run on the final patch has not been
 reported.
 
