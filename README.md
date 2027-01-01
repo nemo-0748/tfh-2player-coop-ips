@@ -95,8 +95,9 @@ files first. Please do not try download play yet.
 - Disconnecting returns you to a usable lobby.
 - The triforce turns the swap off, and the third start spot gets the Link that is not on a pad.
 - Level endings no longer wait on the third Link; the chest room camera follows it.
-- In Roulette Time on the stage screen, Red copies Green's or Blue's pick (chosen at random) instead
-  of counting as the first stage.
+- In Roulette Time on the stage screen, Red copies Green's or Blue's pick, with a 50% chance of each,
+  instead of counting as the first stage. When their picks differ, each stage has an even chance of
+  being chosen.
 - On the roulette cards, the third player is named "Link" and shows the stage it copied.
 
 ## Reproducibility & Verification
