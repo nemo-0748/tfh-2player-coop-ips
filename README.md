@@ -1,12 +1,13 @@
-# Tri Force Heroes: 2-player local co-op patch (IPS)
+# Tri Force Heroes: 2-player co-op patch (IPS)
 
 An unofficial IPS patch for *The Legend of Zelda: Tri Force Heroes* (3DS, USA) that lets two players
-play local co-op. The host controls the third Link and swaps to it by tapping the third player card
+play co-op. The host controls the third Link and swaps to it by tapping the third player card
 on the touch screen.
 
-**Only local play has been tested and is supported at the moment.**
+**Local play and online play through Pretendo work in my testing. Download play and a full 100%
+playthrough of the game have not been tested.**
 
-> **Warning:** please do not try this patch with online play or download play yet.
+> **Warning:** please do not try this patch with download play yet.
 
 No game code, ROMs, or save data are included. You need your own copy of the game.
 
@@ -83,7 +84,7 @@ https://raw.githubusercontent.com/nemo-0748/tfh-2player-coop-ips/main/unistore/t
 
 Then turn on **Enable game patching** in Luma3DS settings (hold SELECT while booting). Installing or
 updating replaces `code.ips` and `cheats.txt` in `luma/titles/0004000000176F00/`, so back up your own
-files first. Local play only: please do not try online or download play yet.
+files first. Please do not try download play yet.
 
 ## What the co-op patch changes
 
@@ -137,10 +138,10 @@ All testing and verification were done by me, extensively and hands-on, on Azaha
 v1.2.0 have also been tested on 3DS systems. The Roulette Time changes in v1.3.0 have been checked on
 Azahar only: the third card shows "Link" and the copied stage.
 
-**Only local play has been tested and is supported at the moment. Online play and download play have
-not been tested.**
+**Local play and online play through Pretendo work in my testing. Download play and a full 100%
+playthrough of the game have not been tested.**
 
-> **Warning:** please do not try this patch with online play or download play yet.
+> **Warning:** please do not try this patch with download play yet.
 
 Testing on Azahar covered:
 
